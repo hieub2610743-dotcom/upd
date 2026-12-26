@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smp.nomendinginfinity.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "EnchantmentMixin",
+    "EnchantmentHelperMixin",
+    "EnchantedBookItemMixin",
+    "ItemStackMixin",
+    "ItemGroupEntriesImplMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
